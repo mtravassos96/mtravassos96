@@ -1,4 +1,4 @@
-# Hi, I'm Matheus Travassos 👋
+# Hi, Matheus Travassos here 👋
 
 **Software Engineer — AI automation & applied AI.** I build production AI agents and
 workflow automations that resolve repetitive work and integrate systems. Python-first,
