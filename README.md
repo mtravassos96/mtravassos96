@@ -41,3 +41,4 @@ I ship AI-first automations across customer service and operations:
 Software Engineer at Agilize (started as an intern, hired on for performance).
 B.Tech in Systems Analysis & Development. Co-author of a peer-reviewed paper in
 computational musicology — [Lattes CV](http://lattes.cnpq.br/8087772005487456).
+
